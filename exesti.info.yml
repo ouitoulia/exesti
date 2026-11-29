@@ -9,6 +9,6 @@ dependencies:
   - ouitoulia:prosopon
 
 # Information added by GitHub Action packaging script on 2026-11-29
-version: '2.5.0'
+version: '3.0.0'
 project: 'Exesti'
-datestamp: 1795936056
+datestamp: 1795943869
